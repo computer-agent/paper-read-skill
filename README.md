@@ -16,6 +16,10 @@ npx skills add Ayanami0730/paper-read-skill -g
 - **方法/算法论文**：模型架构、训练策略与技术创新的全面分析
 - **综述/观点/博客**：论点结构、覆盖完整性与批判性审视
 
+## 工具需求
+
+各 agent 自带的 web fetch 工具即可完整获取 arxiv 论文内容（abstract + HTML 全文），无需额外配置 Firecrawl 等付费抓取服务。
+
 ## 兼容的 Agent
 
 Cursor · Claude Code · Codex · OpenCode
