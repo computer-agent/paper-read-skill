@@ -1,0 +1,34 @@
+# Paper Read Skill
+
+> AI Agent prompts for deep paper reading. Auto-routes to benchmark, methodology, or survey/opinion analysis frameworks.
+
+## What this is
+
+A set of structured prompts (Agent Skills) that guide AI coding assistants through rigorous academic paper analysis. Supports three paper types: benchmark papers, methodology/algorithm papers, and survey/position/opinion papers.
+
+## Install
+
+```
+npx skills add Ayanami0730/paper-read-skill -g
+```
+
+Or manually copy `skills/paper-analysis/` to `~/.cursor/skills/`.
+
+## Compatible agents
+
+Cursor, Claude Code, OpenAI Codex, OpenCode
+
+## Key features
+
+- Type-specific analysis: different frameworks for benchmark vs methodology vs survey papers
+- Contributor tracing: traces author academic lineage and research context
+- Critical analysis: systematic critique covering construct validity, contamination risk, reproducibility
+- Literature network: builds citation graph from the paper outward
+- Metrics explanation: LaTeX formulas with symbol-by-symbol explanation
+
+## Files
+
+- skills/paper-analysis/SKILL.md: Main routing logic and shared instructions
+- skills/paper-analysis/prompts/benchmark.md: Benchmark paper analysis framework
+- skills/paper-analysis/prompts/methodology.md: Methodology paper analysis framework
+- skills/paper-analysis/prompts/survey-opinion.md: Survey and opinion paper analysis framework
