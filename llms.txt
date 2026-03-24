@@ -1,10 +1,10 @@
-# Paper Read Skill
+# AI Reading Skills
 
-> AI Agent prompts for deep paper reading. Auto-routes to benchmark, methodology, or survey/opinion analysis frameworks.
+> AI Agent prompts for deep reading of papers and blog posts. Auto-routes to type-specific analysis frameworks.
 
 ## What this is
 
-A set of structured prompts (Agent Skills) that guide AI coding assistants through rigorous academic paper analysis. Supports three paper types: benchmark papers, methodology/algorithm papers, and survey/position/opinion papers.
+A set of structured prompts (Agent Skills) that guide AI coding assistants through rigorous analysis of academic papers and tech blog posts. Supports multiple content types with specialized frameworks for each.
 
 ## Install
 
@@ -12,23 +12,28 @@ A set of structured prompts (Agent Skills) that guide AI coding assistants throu
 npx skills add Ayanami0730/paper-read-skill -g
 ```
 
-Or manually copy `skills/paper-analysis/` to `~/.cursor/skills/`.
+Or manually copy `skills/` subdirectories to `~/.cursor/skills/`.
 
 ## Compatible agents
 
 Cursor, Claude Code, OpenAI Codex, OpenCode
 
-## Key features
+## Skills included
 
-- Type-specific analysis: different frameworks for benchmark vs methodology vs survey papers
-- Contributor tracing: traces author academic lineage and research context
-- Critical analysis: systematic critique covering construct validity, contamination risk, reproducibility
-- Literature network: builds citation graph from the paper outward
-- Metrics explanation: LaTeX formulas with symbol-by-symbol explanation
+### Paper Analysis
+Type-specific analysis for benchmark, methodology, and survey/opinion papers. Features contributor tracing, critical analysis, literature network building, and LaTeX metrics explanation.
+
+### Blog Reading
+Type-specific analysis for tech blogs: technical-research, product-launch, industry-opinion, and case-story. Outputs in natural Chinese prose paragraphs (no markdown lists). Features narrative deconstruction, evidence strength assessment, and transferable insight extraction.
 
 ## Files
 
-- skills/paper-analysis/SKILL.md: Main routing logic and shared instructions
-- skills/paper-analysis/prompts/benchmark.md: Benchmark paper analysis framework
-- skills/paper-analysis/prompts/methodology.md: Methodology paper analysis framework
-- skills/paper-analysis/prompts/survey-opinion.md: Survey and opinion paper analysis framework
+- skills/paper-analysis/SKILL.md: Paper analysis routing logic and shared instructions
+- skills/paper-analysis/prompts/benchmark.md: Benchmark paper framework
+- skills/paper-analysis/prompts/methodology.md: Methodology paper framework
+- skills/paper-analysis/prompts/survey-opinion.md: Survey and opinion paper framework
+- skills/blog-reading/SKILL.md: Blog reading routing logic and shared instructions
+- skills/blog-reading/prompts/technical-research.md: Technical research blog framework
+- skills/blog-reading/prompts/product-launch.md: Product launch blog framework
+- skills/blog-reading/prompts/industry-opinion.md: Industry opinion blog framework
+- skills/blog-reading/prompts/case-story.md: Case story blog framework
