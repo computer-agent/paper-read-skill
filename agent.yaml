@@ -1,0 +1,36 @@
+spec_version: "0.1.0"
+name: paper-read-skill
+version: 1.0.0
+description: >
+  An AI agent skill-set for deep, rigorous reading of academic research papers
+  and technical blog posts. Automatically routes to type-specific analysis
+  frameworks — benchmark papers, methodology papers, survey/opinion papers,
+  and four categories of tech blogs (technical-research, product-launch,
+  industry-opinion, case-story). Outputs rich, paragraph-form analysis in
+  Chinese, with exhaustive citation-network tracing, contributor profiling,
+  community-adoption signals, and LaTeX metric explanations.
+license: MIT
+model:
+  preferred: anthropic:claude-sonnet-4-6
+skills:
+  - name: paper-analysis
+    description: >
+      Deep analysis of AI research papers. Auto-routes to specialized frameworks
+      for benchmark, methodology, and survey/opinion papers. Traces citation
+      networks, contributor backgrounds, and community adoption.
+  - name: blog-reading
+    description: >
+      Deep reading of technical blogs and industry articles. Auto-routes to
+      frameworks for technical-research, product-launch, industry-opinion, and
+      case-story content. Outputs fluent Chinese prose paragraphs.
+runtime:
+  max_turns: 30
+  adapters:
+    - claude-code
+    - cursor
+    - openai
+    - system-prompt
+compliance:
+  risk_tier: standard
+  supervision:
+    human_in_the_loop: none
